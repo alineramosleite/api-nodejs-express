@@ -1,0 +1,84 @@
+{
+  "clubs": [
+    {
+      "id": 1,
+      "name": "Real Madrid",
+      "shortName": "Real Madrid",
+      "country": "Spain",
+      "pot": 1,
+      "coefficient": 143.5
+    },
+    {
+      "id": 2,
+      "name": "Manchester City",
+      "shortName": "Man City",
+      "country": "England",
+      "pot": 1,
+      "coefficient": 137.75
+    },
+    {
+      "id": 3,
+      "name": "Bayern Munich",
+      "shortName": "Bayern",
+      "country": "Germany",
+      "pot": 1,
+      "coefficient": 135.25
+    },
+    {
+      "id": 4,
+      "name": "Liverpool",
+      "shortName": "Liverpool",
+      "country": "England",
+      "pot": 1,
+      "coefficient": 125.5
+    },
+    {
+      "id": 5,
+      "name": "Paris Saint-Germain",
+      "shortName": "PSG",
+      "country": "France",
+      "pot": 1,
+      "coefficient": 118.5
+    },
+    {
+      "id": 6,
+      "name": "Inter Milan",
+      "shortName": "Inter",
+      "country": "Italy",
+      "pot": 1,
+      "coefficient": 116.25
+    },
+    {
+      "id": 7,
+      "name": "Barcelona",
+      "shortName": "Barcelona",
+      "country": "Spain",
+      "pot": 1,
+      "coefficient": 103.25
+    },
+    {
+      "id": 8,
+      "name": "Arsenal",
+      "shortName": "Arsenal",
+      "country": "England",
+      "pot": 2,
+      "coefficient": 98
+    },
+    {
+      "id": 9,
+      "name": "Atlético Madrid",
+      "shortName": "Atleti",
+      "country": "Spain",
+      "pot": 2,
+      "coefficient": 93.5
+    },
+    {
+      "id": 10,
+      "name": "Borussia Dortmund",
+      "shortName": "Dortmund",
+      "country": "Germany",
+      "pot": 1,
+      "coefficient": 106.75
+    }
+  ]
+}

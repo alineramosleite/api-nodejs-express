@@ -1,0 +1,3149 @@
+{
+  "players": [
+    {
+      "id": 1,
+      "number": 1,
+      "name": "Thibaut Courtois",
+      "position": "Goalkeeper",
+      "nationality": "Belgium",
+      "statistics": {
+        "appearances": 30,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 2,
+      "number": 13,
+      "name": "Andriy Lunin",
+      "position": "Goalkeeper",
+      "nationality": "Ukraine",
+      "statistics": {
+        "appearances": 7,
+        "goals": 0,
+        "assists": 1,
+        "shots": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 3,
+      "number": 2,
+      "name": "Dani Carvajal",
+      "position": "Defender",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 8,
+        "goals": 1,
+        "assists": 0,
+        "shots": 3,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 4,
+      "number": 3,
+      "name": "Éder Militão",
+      "position": "Defender",
+      "nationality": "Brazil",
+      "statistics": {
+        "appearances": 12,
+        "goals": 1,
+        "assists": 1,
+        "shots": 10,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 5,
+      "number": 4,
+      "name": "David Alaba",
+      "position": "Defender",
+      "nationality": "Austria",
+      "statistics": {
+        "appearances": 7,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 6,
+      "number": 17,
+      "name": "Lucas Vázquez",
+      "position": "Defender",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 32,
+        "goals": 1,
+        "assists": 5,
+        "shots": 15,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 7,
+      "number": 20,
+      "name": "Fran García",
+      "position": "Defender",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 31,
+        "goals": 0,
+        "assists": 2,
+        "shots": 13,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 8,
+      "number": 22,
+      "name": "Antonio Rüdiger",
+      "position": "Defender",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 29,
+        "goals": 0,
+        "assists": 0,
+        "shots": 24,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 9,
+      "number": 23,
+      "name": "Ferland Mendy",
+      "position": "Defender",
+      "nationality": "France",
+      "statistics": {
+        "appearances": 14,
+        "goals": 0,
+        "assists": 1,
+        "shots": 0,
+        "yellowCards": 1,
+        "redCards": 1
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 10,
+      "number": 35,
+      "name": "Raúl Asencio",
+      "position": "Defender",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 23,
+        "goals": 0,
+        "assists": 1,
+        "shots": 4,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 11,
+      "number": 5,
+      "name": "Jude Bellingham",
+      "position": "Midfielder",
+      "nationality": "England",
+      "statistics": {
+        "appearances": 31,
+        "goals": 9,
+        "assists": 8,
+        "shots": 62,
+        "yellowCards": 5,
+        "redCards": 1
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 12,
+      "number": 6,
+      "name": "Eduardo Camavinga",
+      "position": "Midfielder",
+      "nationality": "France",
+      "statistics": {
+        "appearances": 19,
+        "goals": 1,
+        "assists": 2,
+        "shots": 7,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 13,
+      "number": 8,
+      "name": "Federico Valverde",
+      "position": "Midfielder",
+      "nationality": "Uruguay",
+      "statistics": {
+        "appearances": 36,
+        "goals": 6,
+        "assists": 4,
+        "shots": 55,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 14,
+      "number": 10,
+      "name": "Luka Modric",
+      "position": "Midfielder",
+      "nationality": "Croatia",
+      "statistics": {
+        "appearances": 35,
+        "goals": 2,
+        "assists": 6,
+        "shots": 22,
+        "yellowCards": 7,
+        "redCards": 0
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 15,
+      "number": 14,
+      "name": "Aurélien Tchouaméni",
+      "position": "Midfielder",
+      "nationality": "France",
+      "statistics": {
+        "appearances": 32,
+        "goals": 0,
+        "assists": 0,
+        "shots": 19,
+        "yellowCards": 5,
+        "redCards": 0
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 16,
+      "number": 15,
+      "name": "Arda Güler",
+      "position": "Midfielder",
+      "nationality": "Turkey",
+      "statistics": {
+        "appearances": 28,
+        "goals": 3,
+        "assists": 4,
+        "shots": 34,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 17,
+      "number": 19,
+      "name": "Dani Ceballos",
+      "position": "Midfielder",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 23,
+        "goals": 0,
+        "assists": 0,
+        "shots": 8,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 18,
+      "number": 21,
+      "name": "Brahim Díaz",
+      "position": "Midfielder",
+      "nationality": "Morocco",
+      "statistics": {
+        "appearances": 31,
+        "goals": 4,
+        "assists": 2,
+        "shots": 29,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 19,
+      "number": 9,
+      "name": "Kylian Mbappé",
+      "position": "Forward",
+      "nationality": "France",
+      "statistics": {
+        "appearances": 34,
+        "goals": 31,
+        "assists": 3,
+        "shots": 160,
+        "yellowCards": 3,
+        "redCards": 1
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 20,
+      "number": 7,
+      "name": "Vinicius Junior",
+      "position": "Forward",
+      "nationality": "Brazil",
+      "statistics": {
+        "appearances": 30,
+        "goals": 11,
+        "assists": 8,
+        "shots": 79,
+        "yellowCards": 8,
+        "redCards": 1
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 21,
+      "number": 11,
+      "name": "Rodrygo",
+      "position": "Forward",
+      "nationality": "Brazil",
+      "statistics": {
+        "appearances": 30,
+        "goals": 6,
+        "assists": 5,
+        "shots": 54,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 22,
+      "number": 16,
+      "name": "Endrick",
+      "position": "Forward",
+      "nationality": "Brazil",
+      "statistics": {
+        "appearances": 22,
+        "goals": 1,
+        "assists": 0,
+        "shots": 24,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 1,
+      "clubName": "Real Madrid"
+    },
+    {
+      "id": 1,
+      "number": 31,
+      "name": "Ederson",
+      "position": "Goalkeeper",
+      "nationality": "Brazil",
+      "statistics": {
+        "appearances": 28,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 2,
+      "number": 18,
+      "name": "Stefan Ortega",
+      "position": "Goalkeeper",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 10,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "name": "Rúben Dias",
+      "position": "Defender",
+      "nationality": "Portugal",
+      "statistics": {
+        "appearances": 35,
+        "goals": 2,
+        "assists": 1,
+        "shots": 14,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 4,
+      "number": 5,
+      "name": "John Stones",
+      "position": "Defender",
+      "nationality": "England",
+      "statistics": {
+        "appearances": 18,
+        "goals": 0,
+        "assists": 1,
+        "shots": 5,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 5,
+      "number": 6,
+      "name": "Akanji",
+      "position": "Defender",
+      "nationality": "Switzerland",
+      "statistics": {
+        "appearances": 30,
+        "goals": 0,
+        "assists": 2,
+        "shots": 6,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 6,
+      "number": 7,
+      "name": "Kyle Walker",
+      "position": "Defender",
+      "nationality": "England",
+      "statistics": {
+        "appearances": 25,
+        "goals": 0,
+        "assists": 1,
+        "shots": 4,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 7,
+      "number": 21,
+      "name": "Sergio Gómez",
+      "position": "Defender",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 12,
+        "goals": 0,
+        "assists": 2,
+        "shots": 5,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 8,
+      "number": 24,
+      "name": "Joško Gvardiol",
+      "position": "Defender",
+      "nationality": "Croatia",
+      "statistics": {
+        "appearances": 36,
+        "goals": 6,
+        "assists": 3,
+        "shots": 28,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 9,
+      "number": 2,
+      "name": "Rico Lewis",
+      "position": "Defender",
+      "nationality": "England",
+      "statistics": {
+        "appearances": 26,
+        "goals": 1,
+        "assists": 4,
+        "shots": 10,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 10,
+      "number": 16,
+      "name": "Rodri",
+      "position": "Midfielder",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 4,
+        "goals": 0,
+        "assists": 0,
+        "shots": 2,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 11,
+      "number": 8,
+      "name": "Matheus Nunes",
+      "position": "Midfielder",
+      "nationality": "Portugal",
+      "statistics": {
+        "appearances": 22,
+        "goals": 2,
+        "assists": 3,
+        "shots": 18,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 12,
+      "number": 20,
+      "name": "Bernardo Silva",
+      "position": "Midfielder",
+      "nationality": "Portugal",
+      "statistics": {
+        "appearances": 38,
+        "goals": 6,
+        "assists": 8,
+        "shots": 45,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 13,
+      "number": 17,
+      "name": "Kevin De Bruyne",
+      "position": "Midfielder",
+      "nationality": "Belgium",
+      "statistics": {
+        "appearances": 18,
+        "goals": 3,
+        "assists": 7,
+        "shots": 32,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 14,
+      "number": 76,
+      "name": "İlkay Gündoğan",
+      "position": "Midfielder",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 28,
+        "goals": 5,
+        "assists": 4,
+        "shots": 30,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 15,
+      "number": 25,
+      "name": "Manuel Akanji",
+      "position": "Midfielder",
+      "nationality": "Switzerland",
+      "statistics": {
+        "appearances": 20,
+        "goals": 0,
+        "assists": 1,
+        "shots": 4,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 16,
+      "number": 47,
+      "name": "Phil Foden",
+      "position": "Midfielder",
+      "nationality": "England",
+      "statistics": {
+        "appearances": 34,
+        "goals": 9,
+        "assists": 9,
+        "shots": 70,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 17,
+      "number": 9,
+      "name": "Erling Haaland",
+      "position": "Forward",
+      "nationality": "Norway",
+      "statistics": {
+        "appearances": 31,
+        "goals": 22,
+        "assists": 5,
+        "shots": 120,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 18,
+      "number": 26,
+      "name": "Jérémy Doku",
+      "position": "Forward",
+      "nationality": "Belgium",
+      "statistics": {
+        "appearances": 30,
+        "goals": 4,
+        "assists": 8,
+        "shots": 48,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 19,
+      "number": 10,
+      "name": "Jack Grealish",
+      "position": "Forward",
+      "nationality": "England",
+      "statistics": {
+        "appearances": 20,
+        "goals": 2,
+        "assists": 4,
+        "shots": 30,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 20,
+      "number": 19,
+      "name": "Savinho",
+      "position": "Forward",
+      "nationality": "Brazil",
+      "statistics": {
+        "appearances": 28,
+        "goals": 5,
+        "assists": 6,
+        "shots": 42,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 2,
+      "clubName": "Man City"
+    },
+    {
+      "id": 1,
+      "number": 26,
+      "name": "Sven Ulreich",
+      "position": "Goalkeeper",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 8,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      "clubId": 3,
+      "clubName": "Bayern"
+    },
+    {
+      "id": 2,
+      "number": 1,
+      "name": "Manuel Neuer",
+      "position": "Goalkeeper",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 32,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 3,
+      "clubName": "Bayern"
+    },
+    {
+      "id": 3,
+      "number": 5,
+      "name": "Leon Goretzka",
+      "position": "Midfielder",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 22,
+        "goals": 3,
+        "assists": 4,
+        "shots": 30,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 3,
+      "clubName": "Bayern"
+    },
+    {
+      "id": 4,
+      "number": 6,
+      "name": "Joshua Kimmich",
+      "position": "Midfielder",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 38,
+        "goals": 4,
+        "assists": 10,
+        "shots": 40,
+        "yellowCards": 5,
+        "redCards": 0
+      },
+      "clubId": 3,
+      "clubName": "Bayern"
+    },
+    {
+      "id": 5,
+      "number": 18,
+      "name": "Alphonso Davies",
+      "position": "Defender",
+      "nationality": "Canada",
+      "statistics": {
+        "appearances": 30,
+        "goals": 1,
+        "assists": 5,
+        "shots": 14,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 3,
+      "clubName": "Bayern"
+    },
+    {
+      "id": 6,
+      "number": 19,
+      "name": "Raphaël Guerreiro",
+      "position": "Defender",
+      "nationality": "Portugal",
+      "statistics": {
+        "appearances": 25,
+        "goals": 2,
+        "assists": 5,
+        "shots": 20,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 3,
+      "clubName": "Bayern"
+    },
+    {
+      "id": 7,
+      "number": 4,
+      "name": "Matthijs de Ligt",
+      "position": "Defender",
+      "nationality": "Netherlands",
+      "statistics": {
+        "appearances": 12,
+        "goals": 0,
+        "assists": 0,
+        "shots": 4,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 3,
+      "clubName": "Bayern"
+    },
+    {
+      "id": 8,
+      "number": 2,
+      "name": "Dayot Upamecano",
+      "position": "Defender",
+      "nationality": "France",
+      "statistics": {
+        "appearances": 28,
+        "goals": 1,
+        "assists": 0,
+        "shots": 8,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 3,
+      "clubName": "Bayern"
+    },
+    {
+      "id": 9,
+      "number": 40,
+      "name": "Min-jae Kim",
+      "position": "Defender",
+      "nationality": "South Korea",
+      "statistics": {
+        "appearances": 30,
+        "goals": 2,
+        "assists": 0,
+        "shots": 10,
+        "yellowCards": 5,
+        "redCards": 0
+      },
+      "clubId": 3,
+      "clubName": "Bayern"
+    },
+    {
+      "id": 10,
+      "number": 15,
+      "name": "João Palhinha",
+      "position": "Midfielder",
+      "nationality": "Portugal",
+      "statistics": {
+        "appearances": 26,
+        "goals": 1,
+        "assists": 2,
+        "shots": 15,
+        "yellowCards": 7,
+        "redCards": 0
+      },
+      "clubId": 3,
+      "clubName": "Bayern"
+    },
+    {
+      "id": 11,
+      "number": 39,
+      "name": "Aleksandar Pavlović",
+      "position": "Midfielder",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 20,
+        "goals": 1,
+        "assists": 2,
+        "shots": 12,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 3,
+      "clubName": "Bayern"
+    },
+    {
+      "id": 12,
+      "number": 25,
+      "name": "Thomas Müller",
+      "position": "Midfielder",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 30,
+        "goals": 3,
+        "assists": 6,
+        "shots": 25,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 3,
+      "clubName": "Bayern"
+    },
+    {
+      "id": 13,
+      "number": 10,
+      "name": "Leroy Sané",
+      "position": "Forward",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 32,
+        "goals": 10,
+        "assists": 8,
+        "shots": 65,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 3,
+      "clubName": "Bayern"
+    },
+    {
+      "id": 14,
+      "number": 11,
+      "name": "Kingsley Coman",
+      "position": "Forward",
+      "nationality": "France",
+      "statistics": {
+        "appearances": 28,
+        "goals": 6,
+        "assists": 7,
+        "shots": 48,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 3,
+      "clubName": "Bayern"
+    },
+    {
+      "id": 15,
+      "number": 22,
+      "name": "Serge Gnabry",
+      "position": "Forward",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 20,
+        "goals": 4,
+        "assists": 3,
+        "shots": 35,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 3,
+      "clubName": "Bayern"
+    },
+    {
+      "id": 16,
+      "number": 42,
+      "name": "Jamal Musiala",
+      "position": "Forward",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 36,
+        "goals": 15,
+        "assists": 12,
+        "shots": 90,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 3,
+      "clubName": "Bayern"
+    },
+    {
+      "id": 17,
+      "number": 9,
+      "name": "Harry Kane",
+      "position": "Forward",
+      "nationality": "England",
+      "statistics": {
+        "appearances": 34,
+        "goals": 25,
+        "assists": 9,
+        "shots": 130,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 3,
+      "clubName": "Bayern"
+    },
+    {
+      "id": 18,
+      "number": 7,
+      "name": "Serge Gnabry",
+      "position": "Forward",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 18,
+        "goals": 3,
+        "assists": 4,
+        "shots": 28,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 3,
+      "clubName": "Bayern"
+    },
+    {
+      "id": 19,
+      "number": 21,
+      "name": "Konrad Laimer",
+      "position": "Midfielder",
+      "nationality": "Austria",
+      "statistics": {
+        "appearances": 26,
+        "goals": 2,
+        "assists": 3,
+        "shots": 20,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 3,
+      "clubName": "Bayern"
+    },
+    {
+      "id": 1,
+      "number": 1,
+      "name": "Alisson Becker",
+      "position": "Goalkeeper",
+      "nationality": "Brazil",
+      "statistics": {
+        "appearances": 36,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      "clubId": 4,
+      "clubName": "Liverpool"
+    },
+    {
+      "id": 2,
+      "number": 62,
+      "name": "Caoimhín Kelleher",
+      "position": "Goalkeeper",
+      "nationality": "Ireland",
+      "statistics": {
+        "appearances": 6,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      "clubId": 4,
+      "clubName": "Liverpool"
+    },
+    {
+      "id": 3,
+      "number": 66,
+      "name": "Trent Alexander-Arnold",
+      "position": "Defender",
+      "nationality": "England",
+      "statistics": {
+        "appearances": 28,
+        "goals": 2,
+        "assists": 8,
+        "shots": 30,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 4,
+      "clubName": "Liverpool"
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "name": "Virgil van Dijk",
+      "position": "Defender",
+      "nationality": "Netherlands",
+      "statistics": {
+        "appearances": 36,
+        "goals": 3,
+        "assists": 1,
+        "shots": 20,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 4,
+      "clubName": "Liverpool"
+    },
+    {
+      "id": 5,
+      "number": 12,
+      "name": "Joe Gomez",
+      "position": "Defender",
+      "nationality": "England",
+      "statistics": {
+        "appearances": 20,
+        "goals": 0,
+        "assists": 1,
+        "shots": 4,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 4,
+      "clubName": "Liverpool"
+    },
+    {
+      "id": 6,
+      "number": 26,
+      "name": "Andrew Robertson",
+      "position": "Defender",
+      "nationality": "Scotland",
+      "statistics": {
+        "appearances": 30,
+        "goals": 0,
+        "assists": 6,
+        "shots": 8,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 4,
+      "clubName": "Liverpool"
+    },
+    {
+      "id": 7,
+      "number": 5,
+      "name": "Ibrahima Konaté",
+      "position": "Defender",
+      "nationality": "France",
+      "statistics": {
+        "appearances": 28,
+        "goals": 2,
+        "assists": 0,
+        "shots": 8,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 4,
+      "clubName": "Liverpool"
+    },
+    {
+      "id": 8,
+      "number": 76,
+      "name": "Conor Bradley",
+      "position": "Defender",
+      "nationality": "Northern Ireland",
+      "statistics": {
+        "appearances": 18,
+        "goals": 0,
+        "assists": 3,
+        "shots": 6,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 4,
+      "clubName": "Liverpool"
+    },
+    {
+      "id": 9,
+      "number": 3,
+      "name": "Wataru Endo",
+      "position": "Midfielder",
+      "nationality": "Japan",
+      "statistics": {
+        "appearances": 25,
+        "goals": 1,
+        "assists": 1,
+        "shots": 10,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 4,
+      "clubName": "Liverpool"
+    },
+    {
+      "id": 10,
+      "number": 14,
+      "name": "Ryan Gravenberch",
+      "position": "Midfielder",
+      "nationality": "Netherlands",
+      "statistics": {
+        "appearances": 38,
+        "goals": 3,
+        "assists": 4,
+        "shots": 28,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 4,
+      "clubName": "Liverpool"
+    },
+    {
+      "id": 11,
+      "number": 17,
+      "name": "Curtis Jones",
+      "position": "Midfielder",
+      "nationality": "England",
+      "statistics": {
+        "appearances": 28,
+        "goals": 4,
+        "assists": 5,
+        "shots": 30,
+        "yellowCards": 5,
+        "redCards": 0
+      },
+      "clubId": 4,
+      "clubName": "Liverpool"
+    },
+    {
+      "id": 12,
+      "number": 38,
+      "name": "Ryan Gravenberch",
+      "position": "Midfielder",
+      "nationality": "Netherlands",
+      "statistics": {
+        "appearances": 32,
+        "goals": 2,
+        "assists": 3,
+        "shots": 18,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 4,
+      "clubName": "Liverpool"
+    },
+    {
+      "id": 13,
+      "number": 8,
+      "name": "Dominik Szoboszlai",
+      "position": "Midfielder",
+      "nationality": "Hungary",
+      "statistics": {
+        "appearances": 35,
+        "goals": 5,
+        "assists": 7,
+        "shots": 55,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 4,
+      "clubName": "Liverpool"
+    },
+    {
+      "id": 14,
+      "number": 10,
+      "name": "Alexis Mac Allister",
+      "position": "Midfielder",
+      "nationality": "Argentina",
+      "statistics": {
+        "appearances": 36,
+        "goals": 6,
+        "assists": 5,
+        "shots": 45,
+        "yellowCards": 6,
+        "redCards": 0
+      },
+      "clubId": 4,
+      "clubName": "Liverpool"
+    },
+    {
+      "id": 15,
+      "number": 11,
+      "name": "Mohamed Salah",
+      "position": "Forward",
+      "nationality": "Egypt",
+      "statistics": {
+        "appearances": 36,
+        "goals": 24,
+        "assists": 13,
+        "shots": 120,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 4,
+      "clubName": "Liverpool"
+    },
+    {
+      "id": 16,
+      "number": 7,
+      "name": "Luis Díaz",
+      "position": "Forward",
+      "nationality": "Colombia",
+      "statistics": {
+        "appearances": 36,
+        "goals": 13,
+        "assists": 7,
+        "shots": 90,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 4,
+      "clubName": "Liverpool"
+    },
+    {
+      "id": 17,
+      "number": 9,
+      "name": "Darwin Núñez",
+      "position": "Forward",
+      "nationality": "Uruguay",
+      "statistics": {
+        "appearances": 28,
+        "goals": 11,
+        "assists": 4,
+        "shots": 70,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 4,
+      "clubName": "Liverpool"
+    },
+    {
+      "id": 18,
+      "number": 20,
+      "name": "Diogo Jota",
+      "position": "Forward",
+      "nationality": "Portugal",
+      "statistics": {
+        "appearances": 18,
+        "goals": 6,
+        "assists": 2,
+        "shots": 40,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 4,
+      "clubName": "Liverpool"
+    },
+    {
+      "id": 19,
+      "number": 19,
+      "name": "Harvey Elliott",
+      "position": "Midfielder",
+      "nationality": "England",
+      "statistics": {
+        "appearances": 22,
+        "goals": 3,
+        "assists": 4,
+        "shots": 25,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 4,
+      "clubName": "Liverpool"
+    },
+    {
+      "id": 1,
+      "number": 50,
+      "name": "Gianluigi Donnarumma",
+      "position": "Goalkeeper",
+      "nationality": "Italy",
+      "statistics": {
+        "appearances": 36,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 5,
+      "clubName": "PSG"
+    },
+    {
+      "id": 2,
+      "number": 99,
+      "name": "Matvey Safonov",
+      "position": "Goalkeeper",
+      "nationality": "Russia",
+      "statistics": {
+        "appearances": 6,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      "clubId": 5,
+      "clubName": "PSG"
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "name": "Presnel Kimpembe",
+      "position": "Defender",
+      "nationality": "France",
+      "statistics": {
+        "appearances": 8,
+        "goals": 0,
+        "assists": 0,
+        "shots": 2,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 5,
+      "clubName": "PSG"
+    },
+    {
+      "id": 4,
+      "number": 5,
+      "name": "Marquinhos",
+      "position": "Defender",
+      "nationality": "Brazil",
+      "statistics": {
+        "appearances": 34,
+        "goals": 2,
+        "assists": 1,
+        "shots": 14,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 5,
+      "clubName": "PSG"
+    },
+    {
+      "id": 5,
+      "number": 2,
+      "name": "Achraf Hakimi",
+      "position": "Defender",
+      "nationality": "Morocco",
+      "statistics": {
+        "appearances": 34,
+        "goals": 4,
+        "assists": 9,
+        "shots": 35,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 5,
+      "clubName": "PSG"
+    },
+    {
+      "id": 6,
+      "number": 25,
+      "name": "Nuno Mendes",
+      "position": "Defender",
+      "nationality": "Portugal",
+      "statistics": {
+        "appearances": 28,
+        "goals": 2,
+        "assists": 5,
+        "shots": 20,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 5,
+      "clubName": "PSG"
+    },
+    {
+      "id": 7,
+      "number": 6,
+      "name": "Warren Zaïre-Emery",
+      "position": "Midfielder",
+      "nationality": "France",
+      "statistics": {
+        "appearances": 30,
+        "goals": 3,
+        "assists": 4,
+        "shots": 28,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 5,
+      "clubName": "PSG"
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "name": "Fabian Ruiz",
+      "position": "Midfielder",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 32,
+        "goals": 5,
+        "assists": 6,
+        "shots": 40,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 5,
+      "clubName": "PSG"
+    },
+    {
+      "id": 9,
+      "number": 15,
+      "name": "João Neves",
+      "position": "Midfielder",
+      "nationality": "Portugal",
+      "statistics": {
+        "appearances": 35,
+        "goals": 2,
+        "assists": 5,
+        "shots": 22,
+        "yellowCards": 5,
+        "redCards": 0
+      },
+      "clubId": 5,
+      "clubName": "PSG"
+    },
+    {
+      "id": 10,
+      "number": 23,
+      "name": "Vitinha",
+      "position": "Midfielder",
+      "nationality": "Portugal",
+      "statistics": {
+        "appearances": 36,
+        "goals": 4,
+        "assists": 7,
+        "shots": 35,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 5,
+      "clubName": "PSG"
+    },
+    {
+      "id": 11,
+      "number": 29,
+      "name": "Bradley Barcola",
+      "position": "Forward",
+      "nationality": "France",
+      "statistics": {
+        "appearances": 36,
+        "goals": 16,
+        "assists": 9,
+        "shots": 88,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 5,
+      "clubName": "PSG"
+    },
+    {
+      "id": 12,
+      "number": 10,
+      "name": "Ousmane Dembélé",
+      "position": "Forward",
+      "nationality": "France",
+      "statistics": {
+        "appearances": 34,
+        "goals": 13,
+        "assists": 10,
+        "shots": 85,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 5,
+      "clubName": "PSG"
+    },
+    {
+      "id": 13,
+      "number": 9,
+      "name": "Gonçalo Ramos",
+      "position": "Forward",
+      "nationality": "Portugal",
+      "statistics": {
+        "appearances": 28,
+        "goals": 12,
+        "assists": 3,
+        "shots": 65,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 5,
+      "clubName": "PSG"
+    },
+    {
+      "id": 14,
+      "number": 7,
+      "name": "Khvicha Kvaratskhelia",
+      "position": "Forward",
+      "nationality": "Georgia",
+      "statistics": {
+        "appearances": 16,
+        "goals": 5,
+        "assists": 4,
+        "shots": 40,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 5,
+      "clubName": "PSG"
+    },
+    {
+      "id": 15,
+      "number": 17,
+      "name": "Randal Kolo Muani",
+      "position": "Forward",
+      "nationality": "France",
+      "statistics": {
+        "appearances": 18,
+        "goals": 4,
+        "assists": 3,
+        "shots": 30,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 5,
+      "clubName": "PSG"
+    },
+    {
+      "id": 16,
+      "number": 14,
+      "name": "Désiré Doué",
+      "position": "Forward",
+      "nationality": "France",
+      "statistics": {
+        "appearances": 20,
+        "goals": 4,
+        "assists": 3,
+        "shots": 32,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 5,
+      "clubName": "PSG"
+    },
+    {
+      "id": 17,
+      "number": 35,
+      "name": "Lucas Beraldo",
+      "position": "Defender",
+      "nationality": "Brazil",
+      "statistics": {
+        "appearances": 22,
+        "goals": 0,
+        "assists": 1,
+        "shots": 5,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 5,
+      "clubName": "PSG"
+    },
+    {
+      "id": 18,
+      "number": 4,
+      "name": "Willian Pacho",
+      "position": "Defender",
+      "nationality": "Ecuador",
+      "statistics": {
+        "appearances": 26,
+        "goals": 1,
+        "assists": 0,
+        "shots": 7,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 5,
+      "clubName": "PSG"
+    },
+    {
+      "id": 1,
+      "number": 1,
+      "name": "Yann Sommer",
+      "position": "Goalkeeper",
+      "nationality": "Switzerland",
+      "statistics": {
+        "appearances": 34,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 6,
+      "clubName": "Inter"
+    },
+    {
+      "id": 2,
+      "number": 21,
+      "name": "Josep Martínez",
+      "position": "Goalkeeper",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 6,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      "clubId": 6,
+      "clubName": "Inter"
+    },
+    {
+      "id": 3,
+      "number": 6,
+      "name": "Federico Dimarco",
+      "position": "Defender",
+      "nationality": "Italy",
+      "statistics": {
+        "appearances": 34,
+        "goals": 4,
+        "assists": 8,
+        "shots": 35,
+        "yellowCards": 5,
+        "redCards": 0
+      },
+      "clubId": 6,
+      "clubName": "Inter"
+    },
+    {
+      "id": 4,
+      "number": 15,
+      "name": "Francesco Acerbi",
+      "position": "Defender",
+      "nationality": "Italy",
+      "statistics": {
+        "appearances": 28,
+        "goals": 1,
+        "assists": 0,
+        "shots": 8,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 6,
+      "clubName": "Inter"
+    },
+    {
+      "id": 5,
+      "number": 28,
+      "name": "Benjamin Pavard",
+      "position": "Defender",
+      "nationality": "France",
+      "statistics": {
+        "appearances": 30,
+        "goals": 2,
+        "assists": 2,
+        "shots": 15,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 6,
+      "clubName": "Inter"
+    },
+    {
+      "id": 6,
+      "number": 36,
+      "name": "Matteo Darmian",
+      "position": "Defender",
+      "nationality": "Italy",
+      "statistics": {
+        "appearances": 28,
+        "goals": 1,
+        "assists": 3,
+        "shots": 10,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 6,
+      "clubName": "Inter"
+    },
+    {
+      "id": 7,
+      "number": 95,
+      "name": "Alessandro Bastoni",
+      "position": "Defender",
+      "nationality": "Italy",
+      "statistics": {
+        "appearances": 36,
+        "goals": 2,
+        "assists": 4,
+        "shots": 20,
+        "yellowCards": 5,
+        "redCards": 0
+      },
+      "clubId": 6,
+      "clubName": "Inter"
+    },
+    {
+      "id": 8,
+      "number": 2,
+      "name": "Denzel Dumfries",
+      "position": "Defender",
+      "nationality": "Netherlands",
+      "statistics": {
+        "appearances": 30,
+        "goals": 3,
+        "assists": 6,
+        "shots": 28,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 6,
+      "clubName": "Inter"
+    },
+    {
+      "id": 9,
+      "number": 23,
+      "name": "Nicolò Barella",
+      "position": "Midfielder",
+      "nationality": "Italy",
+      "statistics": {
+        "appearances": 36,
+        "goals": 5,
+        "assists": 9,
+        "shots": 50,
+        "yellowCards": 6,
+        "redCards": 0
+      },
+      "clubId": 6,
+      "clubName": "Inter"
+    },
+    {
+      "id": 10,
+      "number": 77,
+      "name": "Marcelo Brozović",
+      "position": "Midfielder",
+      "nationality": "Croatia",
+      "statistics": {
+        "appearances": 10,
+        "goals": 0,
+        "assists": 2,
+        "shots": 8,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 6,
+      "clubName": "Inter"
+    },
+    {
+      "id": 11,
+      "number": 20,
+      "name": "Hakan Çalhanoğlu",
+      "position": "Midfielder",
+      "nationality": "Turkey",
+      "statistics": {
+        "appearances": 32,
+        "goals": 6,
+        "assists": 5,
+        "shots": 45,
+        "yellowCards": 5,
+        "redCards": 0
+      },
+      "clubId": 6,
+      "clubName": "Inter"
+    },
+    {
+      "id": 12,
+      "number": 22,
+      "name": "Henrikh Mkhitaryan",
+      "position": "Midfielder",
+      "nationality": "Armenia",
+      "statistics": {
+        "appearances": 30,
+        "goals": 3,
+        "assists": 4,
+        "shots": 25,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 6,
+      "clubName": "Inter"
+    },
+    {
+      "id": 13,
+      "number": 14,
+      "name": "Davide Frattesi",
+      "position": "Midfielder",
+      "nationality": "Italy",
+      "statistics": {
+        "appearances": 34,
+        "goals": 8,
+        "assists": 3,
+        "shots": 45,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 6,
+      "clubName": "Inter"
+    },
+    {
+      "id": 14,
+      "number": 9,
+      "name": "Marcus Thuram",
+      "position": "Forward",
+      "nationality": "France",
+      "statistics": {
+        "appearances": 34,
+        "goals": 13,
+        "assists": 8,
+        "shots": 80,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 6,
+      "clubName": "Inter"
+    },
+    {
+      "id": 15,
+      "number": 10,
+      "name": "Lautaro Martínez",
+      "position": "Forward",
+      "nationality": "Argentina",
+      "statistics": {
+        "appearances": 36,
+        "goals": 18,
+        "assists": 6,
+        "shots": 95,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 6,
+      "clubName": "Inter"
+    },
+    {
+      "id": 16,
+      "number": 8,
+      "name": "Marko Arnautović",
+      "position": "Forward",
+      "nationality": "Austria",
+      "statistics": {
+        "appearances": 20,
+        "goals": 4,
+        "assists": 2,
+        "shots": 30,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 6,
+      "clubName": "Inter"
+    },
+    {
+      "id": 17,
+      "number": 11,
+      "name": "Joaquín Correa",
+      "position": "Forward",
+      "nationality": "Argentina",
+      "statistics": {
+        "appearances": 12,
+        "goals": 2,
+        "assists": 1,
+        "shots": 15,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 6,
+      "clubName": "Inter"
+    },
+    {
+      "id": 1,
+      "number": 13,
+      "name": "Iñaki Peña",
+      "position": "Goalkeeper",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 36,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 7,
+      "clubName": "Barcelona"
+    },
+    {
+      "id": 2,
+      "number": 25,
+      "name": "Wojciech Szczęsny",
+      "position": "Goalkeeper",
+      "nationality": "Poland",
+      "statistics": {
+        "appearances": 10,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      "clubId": 7,
+      "clubName": "Barcelona"
+    },
+    {
+      "id": 3,
+      "number": 23,
+      "name": "Jules Koundé",
+      "position": "Defender",
+      "nationality": "France",
+      "statistics": {
+        "appearances": 34,
+        "goals": 2,
+        "assists": 5,
+        "shots": 22,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 7,
+      "clubName": "Barcelona"
+    },
+    {
+      "id": 4,
+      "number": 24,
+      "name": "Eric García",
+      "position": "Defender",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 22,
+        "goals": 0,
+        "assists": 1,
+        "shots": 5,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 7,
+      "clubName": "Barcelona"
+    },
+    {
+      "id": 5,
+      "number": 3,
+      "name": "Alejandro Balde",
+      "position": "Defender",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 30,
+        "goals": 2,
+        "assists": 4,
+        "shots": 18,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 7,
+      "clubName": "Barcelona"
+    },
+    {
+      "id": 6,
+      "number": 4,
+      "name": "Ronald Araújo",
+      "position": "Defender",
+      "nationality": "Uruguay",
+      "statistics": {
+        "appearances": 12,
+        "goals": 1,
+        "assists": 0,
+        "shots": 8,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 7,
+      "clubName": "Barcelona"
+    },
+    {
+      "id": 7,
+      "number": 2,
+      "name": "Pau Cubarsí",
+      "position": "Defender",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 32,
+        "goals": 1,
+        "assists": 1,
+        "shots": 10,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 7,
+      "clubName": "Barcelona"
+    },
+    {
+      "id": 8,
+      "number": 5,
+      "name": "Íñigo Martínez",
+      "position": "Defender",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 28,
+        "goals": 1,
+        "assists": 0,
+        "shots": 8,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 7,
+      "clubName": "Barcelona"
+    },
+    {
+      "id": 9,
+      "number": 8,
+      "name": "Pedri",
+      "position": "Midfielder",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 26,
+        "goals": 4,
+        "assists": 6,
+        "shots": 40,
+        "yellowCards": 5,
+        "redCards": 0
+      },
+      "clubId": 7,
+      "clubName": "Barcelona"
+    },
+    {
+      "id": 10,
+      "number": 6,
+      "name": "Gavi",
+      "position": "Midfielder",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 20,
+        "goals": 2,
+        "assists": 3,
+        "shots": 22,
+        "yellowCards": 6,
+        "redCards": 0
+      },
+      "clubId": 7,
+      "clubName": "Barcelona"
+    },
+    {
+      "id": 11,
+      "number": 15,
+      "name": "Andreas Christensen",
+      "position": "Midfielder",
+      "nationality": "Denmark",
+      "statistics": {
+        "appearances": 14,
+        "goals": 0,
+        "assists": 1,
+        "shots": 4,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 7,
+      "clubName": "Barcelona"
+    },
+    {
+      "id": 12,
+      "number": 21,
+      "name": "Frenkie de Jong",
+      "position": "Midfielder",
+      "nationality": "Netherlands",
+      "statistics": {
+        "appearances": 18,
+        "goals": 1,
+        "assists": 2,
+        "shots": 15,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 7,
+      "clubName": "Barcelona"
+    },
+    {
+      "id": 13,
+      "number": 26,
+      "name": "Marc Casadó",
+      "position": "Midfielder",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 30,
+        "goals": 1,
+        "assists": 2,
+        "shots": 12,
+        "yellowCards": 5,
+        "redCards": 0
+      },
+      "clubId": 7,
+      "clubName": "Barcelona"
+    },
+    {
+      "id": 14,
+      "number": 19,
+      "name": "Lamine Yamal",
+      "position": "Forward",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 36,
+        "goals": 15,
+        "assists": 20,
+        "shots": 95,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 7,
+      "clubName": "Barcelona"
+    },
+    {
+      "id": 15,
+      "number": 9,
+      "name": "Robert Lewandowski",
+      "position": "Forward",
+      "nationality": "Poland",
+      "statistics": {
+        "appearances": 34,
+        "goals": 27,
+        "assists": 7,
+        "shots": 140,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 7,
+      "clubName": "Barcelona"
+    },
+    {
+      "id": 16,
+      "number": 11,
+      "name": "Raphinha",
+      "position": "Forward",
+      "nationality": "Brazil",
+      "statistics": {
+        "appearances": 36,
+        "goals": 19,
+        "assists": 14,
+        "shots": 110,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 7,
+      "clubName": "Barcelona"
+    },
+    {
+      "id": 17,
+      "number": 31,
+      "name": "Fermín López",
+      "position": "Midfielder",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 28,
+        "goals": 6,
+        "assists": 4,
+        "shots": 40,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 7,
+      "clubName": "Barcelona"
+    },
+    {
+      "id": 18,
+      "number": 17,
+      "name": "Dani Olmo",
+      "position": "Midfielder",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 20,
+        "goals": 5,
+        "assists": 5,
+        "shots": 35,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 7,
+      "clubName": "Barcelona"
+    },
+    {
+      "id": 1,
+      "number": 1,
+      "name": "David Raya",
+      "position": "Goalkeeper",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 36,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 8,
+      "clubName": "Arsenal"
+    },
+    {
+      "id": 2,
+      "number": 22,
+      "name": "Jakub Kiwior",
+      "position": "Defender",
+      "nationality": "Poland",
+      "statistics": {
+        "appearances": 16,
+        "goals": 0,
+        "assists": 1,
+        "shots": 4,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 8,
+      "clubName": "Arsenal"
+    },
+    {
+      "id": 3,
+      "number": 6,
+      "name": "Gabriel Magalhães",
+      "position": "Defender",
+      "nationality": "Brazil",
+      "statistics": {
+        "appearances": 34,
+        "goals": 3,
+        "assists": 0,
+        "shots": 18,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 8,
+      "clubName": "Arsenal"
+    },
+    {
+      "id": 4,
+      "number": 12,
+      "name": "Jurriën Timber",
+      "position": "Defender",
+      "nationality": "Netherlands",
+      "statistics": {
+        "appearances": 32,
+        "goals": 1,
+        "assists": 3,
+        "shots": 15,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 8,
+      "clubName": "Arsenal"
+    },
+    {
+      "id": 5,
+      "number": 2,
+      "name": "Ben White",
+      "position": "Defender",
+      "nationality": "England",
+      "statistics": {
+        "appearances": 22,
+        "goals": 0,
+        "assists": 2,
+        "shots": 8,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 8,
+      "clubName": "Arsenal"
+    },
+    {
+      "id": 6,
+      "number": 35,
+      "name": "Oleksandr Zinchenko",
+      "position": "Defender",
+      "nationality": "Ukraine",
+      "statistics": {
+        "appearances": 16,
+        "goals": 0,
+        "assists": 3,
+        "shots": 6,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 8,
+      "clubName": "Arsenal"
+    },
+    {
+      "id": 7,
+      "number": 4,
+      "name": "Ben White",
+      "position": "Defender",
+      "nationality": "England",
+      "statistics": {
+        "appearances": 25,
+        "goals": 0,
+        "assists": 2,
+        "shots": 7,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 8,
+      "clubName": "Arsenal"
+    },
+    {
+      "id": 8,
+      "number": 3,
+      "name": "Kieran Tierney",
+      "position": "Defender",
+      "nationality": "Scotland",
+      "statistics": {
+        "appearances": 10,
+        "goals": 0,
+        "assists": 1,
+        "shots": 3,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 8,
+      "clubName": "Arsenal"
+    },
+    {
+      "id": 9,
+      "number": 5,
+      "name": "Thomas Partey",
+      "position": "Midfielder",
+      "nationality": "Ghana",
+      "statistics": {
+        "appearances": 20,
+        "goals": 1,
+        "assists": 2,
+        "shots": 15,
+        "yellowCards": 5,
+        "redCards": 0
+      },
+      "clubId": 8,
+      "clubName": "Arsenal"
+    },
+    {
+      "id": 10,
+      "number": 8,
+      "name": "Martin Ødegaard",
+      "position": "Midfielder",
+      "nationality": "Norway",
+      "statistics": {
+        "appearances": 28,
+        "goals": 6,
+        "assists": 8,
+        "shots": 55,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 8,
+      "clubName": "Arsenal"
+    },
+    {
+      "id": 11,
+      "number": 29,
+      "name": "Kai Havertz",
+      "position": "Midfielder",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 36,
+        "goals": 13,
+        "assists": 6,
+        "shots": 70,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 8,
+      "clubName": "Arsenal"
+    },
+    {
+      "id": 12,
+      "number": 41,
+      "name": "Declan Rice",
+      "position": "Midfielder",
+      "nationality": "England",
+      "statistics": {
+        "appearances": 36,
+        "goals": 7,
+        "assists": 9,
+        "shots": 50,
+        "yellowCards": 8,
+        "redCards": 0
+      },
+      "clubId": 8,
+      "clubName": "Arsenal"
+    },
+    {
+      "id": 13,
+      "number": 34,
+      "name": "Granit Xhaka",
+      "position": "Midfielder",
+      "nationality": "Switzerland",
+      "statistics": {
+        "appearances": 0,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      "clubId": 8,
+      "clubName": "Arsenal"
+    },
+    {
+      "id": 14,
+      "number": 11,
+      "name": "Gabriel Martinelli",
+      "position": "Forward",
+      "nationality": "Brazil",
+      "statistics": {
+        "appearances": 32,
+        "goals": 9,
+        "assists": 5,
+        "shots": 70,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 8,
+      "clubName": "Arsenal"
+    },
+    {
+      "id": 15,
+      "number": 7,
+      "name": "Bukayo Saka",
+      "position": "Forward",
+      "nationality": "England",
+      "statistics": {
+        "appearances": 30,
+        "goals": 16,
+        "assists": 11,
+        "shots": 90,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 8,
+      "clubName": "Arsenal"
+    },
+    {
+      "id": 16,
+      "number": 9,
+      "name": "Raheem Sterling",
+      "position": "Forward",
+      "nationality": "England",
+      "statistics": {
+        "appearances": 14,
+        "goals": 2,
+        "assists": 3,
+        "shots": 22,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      "clubId": 8,
+      "clubName": "Arsenal"
+    },
+    {
+      "id": 17,
+      "number": 14,
+      "name": "Leandro Trossard",
+      "position": "Forward",
+      "nationality": "Belgium",
+      "statistics": {
+        "appearances": 32,
+        "goals": 8,
+        "assists": 5,
+        "shots": 55,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 8,
+      "clubName": "Arsenal"
+    },
+    {
+      "id": 18,
+      "number": 24,
+      "name": "Reiss Nelson",
+      "position": "Forward",
+      "nationality": "England",
+      "statistics": {
+        "appearances": 12,
+        "goals": 2,
+        "assists": 1,
+        "shots": 15,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      "clubId": 8,
+      "clubName": "Arsenal"
+    },
+    {
+      "id": 1,
+      "number": 13,
+      "name": "Jan Oblak",
+      "position": "Goalkeeper",
+      "nationality": "Slovenia",
+      "statistics": {
+        "appearances": 36,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 9,
+      "clubName": "Atleti"
+    },
+    {
+      "id": 2,
+      "number": 16,
+      "name": "Ivo Grbić",
+      "position": "Goalkeeper",
+      "nationality": "Croatia",
+      "statistics": {
+        "appearances": 4,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      "clubId": 9,
+      "clubName": "Atleti"
+    },
+    {
+      "id": 3,
+      "number": 2,
+      "name": "José María Giménez",
+      "position": "Defender",
+      "nationality": "Uruguay",
+      "statistics": {
+        "appearances": 28,
+        "goals": 1,
+        "assists": 0,
+        "shots": 10,
+        "yellowCards": 5,
+        "redCards": 0
+      },
+      "clubId": 9,
+      "clubName": "Atleti"
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "name": "Robin Le Normand",
+      "position": "Defender",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 30,
+        "goals": 1,
+        "assists": 0,
+        "shots": 8,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 9,
+      "clubName": "Atleti"
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "name": "Axel Witsel",
+      "position": "Defender",
+      "nationality": "Belgium",
+      "statistics": {
+        "appearances": 18,
+        "goals": 0,
+        "assists": 1,
+        "shots": 6,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 9,
+      "clubName": "Atleti"
+    },
+    {
+      "id": 6,
+      "number": 23,
+      "name": "Marcos Llorente",
+      "position": "Midfielder",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 32,
+        "goals": 4,
+        "assists": 5,
+        "shots": 30,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 9,
+      "clubName": "Atleti"
+    },
+    {
+      "id": 7,
+      "number": 3,
+      "name": "Mario Hermoso",
+      "position": "Defender",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 22,
+        "goals": 1,
+        "assists": 1,
+        "shots": 8,
+        "yellowCards": 5,
+        "redCards": 0
+      },
+      "clubId": 9,
+      "clubName": "Atleti"
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "name": "Rodrigo De Paul",
+      "position": "Midfielder",
+      "nationality": "Argentina",
+      "statistics": {
+        "appearances": 34,
+        "goals": 3,
+        "assists": 6,
+        "shots": 35,
+        "yellowCards": 6,
+        "redCards": 0
+      },
+      "clubId": 9,
+      "clubName": "Atleti"
+    },
+    {
+      "id": 9,
+      "number": 14,
+      "name": "Marcos Llorente",
+      "position": "Midfielder",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 28,
+        "goals": 3,
+        "assists": 4,
+        "shots": 25,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 9,
+      "clubName": "Atleti"
+    },
+    {
+      "id": 10,
+      "number": 10,
+      "name": "Antoine Griezmann",
+      "position": "Forward",
+      "nationality": "France",
+      "statistics": {
+        "appearances": 34,
+        "goals": 14,
+        "assists": 10,
+        "shots": 90,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 9,
+      "clubName": "Atleti"
+    },
+    {
+      "id": 11,
+      "number": 7,
+      "name": "Álvaro Morata",
+      "position": "Forward",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 28,
+        "goals": 10,
+        "assists": 4,
+        "shots": 65,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 9,
+      "clubName": "Atleti"
+    },
+    {
+      "id": 12,
+      "number": 19,
+      "name": "Julián Álvarez",
+      "position": "Forward",
+      "nationality": "Argentina",
+      "statistics": {
+        "appearances": 36,
+        "goals": 19,
+        "assists": 8,
+        "shots": 95,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 9,
+      "clubName": "Atleti"
+    },
+    {
+      "id": 13,
+      "number": 11,
+      "name": "Samuel Lino",
+      "position": "Forward",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 28,
+        "goals": 5,
+        "assists": 6,
+        "shots": 40,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 9,
+      "clubName": "Atleti"
+    },
+    {
+      "id": 14,
+      "number": 21,
+      "name": "Ángel Correa",
+      "position": "Forward",
+      "nationality": "Argentina",
+      "statistics": {
+        "appearances": 26,
+        "goals": 5,
+        "assists": 5,
+        "shots": 35,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 9,
+      "clubName": "Atleti"
+    },
+    {
+      "id": 15,
+      "number": 6,
+      "name": "Koke",
+      "position": "Midfielder",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 30,
+        "goals": 1,
+        "assists": 4,
+        "shots": 18,
+        "yellowCards": 5,
+        "redCards": 0
+      },
+      "clubId": 9,
+      "clubName": "Atleti"
+    },
+    {
+      "id": 16,
+      "number": 24,
+      "name": "Pablo Barrios",
+      "position": "Midfielder",
+      "nationality": "Spain",
+      "statistics": {
+        "appearances": 26,
+        "goals": 2,
+        "assists": 3,
+        "shots": 20,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 9,
+      "clubName": "Atleti"
+    },
+    {
+      "id": 17,
+      "number": 20,
+      "name": "Conor Gallagher",
+      "position": "Midfielder",
+      "nationality": "England",
+      "statistics": {
+        "appearances": 32,
+        "goals": 3,
+        "assists": 4,
+        "shots": 28,
+        "yellowCards": 7,
+        "redCards": 0
+      },
+      "clubId": 9,
+      "clubName": "Atleti"
+    },
+    {
+      "id": 1,
+      "number": 35,
+      "name": "Gregor Kobel",
+      "position": "Goalkeeper",
+      "nationality": "Switzerland",
+      "statistics": {
+        "appearances": 32,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 10,
+      "clubName": "Dortmund"
+    },
+    {
+      "id": 2,
+      "number": 33,
+      "name": "Alexander Meyer",
+      "position": "Goalkeeper",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 6,
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      "clubId": 10,
+      "clubName": "Dortmund"
+    },
+    {
+      "id": 3,
+      "number": 26,
+      "name": "Niklas Süle",
+      "position": "Defender",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 28,
+        "goals": 0,
+        "assists": 1,
+        "shots": 8,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 10,
+      "clubName": "Dortmund"
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "name": "Nico Schlotterbeck",
+      "position": "Defender",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 34,
+        "goals": 1,
+        "assists": 2,
+        "shots": 12,
+        "yellowCards": 6,
+        "redCards": 0
+      },
+      "clubId": 10,
+      "clubName": "Dortmund"
+    },
+    {
+      "id": 5,
+      "number": 25,
+      "name": "Emre Can",
+      "position": "Midfielder",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 28,
+        "goals": 2,
+        "assists": 2,
+        "shots": 20,
+        "yellowCards": 6,
+        "redCards": 0
+      },
+      "clubId": 10,
+      "clubName": "Dortmund"
+    },
+    {
+      "id": 6,
+      "number": 14,
+      "name": "Gio Reyna",
+      "position": "Midfielder",
+      "nationality": "USA",
+      "statistics": {
+        "appearances": 20,
+        "goals": 2,
+        "assists": 4,
+        "shots": 22,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 10,
+      "clubName": "Dortmund"
+    },
+    {
+      "id": 7,
+      "number": 5,
+      "name": "Pascal Groß",
+      "position": "Midfielder",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 34,
+        "goals": 4,
+        "assists": 5,
+        "shots": 30,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 10,
+      "clubName": "Dortmund"
+    },
+    {
+      "id": 8,
+      "number": 19,
+      "name": "Julian Brandt",
+      "position": "Midfielder",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 34,
+        "goals": 7,
+        "assists": 10,
+        "shots": 55,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 10,
+      "clubName": "Dortmund"
+    },
+    {
+      "id": 9,
+      "number": 44,
+      "name": "Felix Nmecha",
+      "position": "Midfielder",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 28,
+        "goals": 3,
+        "assists": 4,
+        "shots": 25,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 10,
+      "clubName": "Dortmund"
+    },
+    {
+      "id": 10,
+      "number": 22,
+      "name": "Ramy Bensebaini",
+      "position": "Defender",
+      "nationality": "Algeria",
+      "statistics": {
+        "appearances": 26,
+        "goals": 2,
+        "assists": 3,
+        "shots": 14,
+        "yellowCards": 4,
+        "redCards": 0
+      },
+      "clubId": 10,
+      "clubName": "Dortmund"
+    },
+    {
+      "id": 11,
+      "number": 30,
+      "name": "Waldemar Anton",
+      "position": "Defender",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 30,
+        "goals": 0,
+        "assists": 1,
+        "shots": 6,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 10,
+      "clubName": "Dortmund"
+    },
+    {
+      "id": 12,
+      "number": 38,
+      "name": "Pascal Groß",
+      "position": "Defender",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 18,
+        "goals": 1,
+        "assists": 2,
+        "shots": 8,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 10,
+      "clubName": "Dortmund"
+    },
+    {
+      "id": 13,
+      "number": 17,
+      "name": "Serhou Guirassy",
+      "position": "Forward",
+      "nationality": "Guinea",
+      "statistics": {
+        "appearances": 34,
+        "goals": 22,
+        "assists": 5,
+        "shots": 100,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 10,
+      "clubName": "Dortmund"
+    },
+    {
+      "id": 14,
+      "number": 10,
+      "name": "Karim Adeyemi",
+      "position": "Forward",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 28,
+        "goals": 8,
+        "assists": 6,
+        "shots": 60,
+        "yellowCards": 3,
+        "redCards": 0
+      },
+      "clubId": 10,
+      "clubName": "Dortmund"
+    },
+    {
+      "id": 15,
+      "number": 23,
+      "name": "Jamie Gittens",
+      "position": "Forward",
+      "nationality": "England",
+      "statistics": {
+        "appearances": 30,
+        "goals": 7,
+        "assists": 7,
+        "shots": 55,
+        "yellowCards": 2,
+        "redCards": 0
+      },
+      "clubId": 10,
+      "clubName": "Dortmund"
+    },
+    {
+      "id": 16,
+      "number": 11,
+      "name": "Donyell Malen",
+      "position": "Forward",
+      "nationality": "Netherlands",
+      "statistics": {
+        "appearances": 24,
+        "goals": 5,
+        "assists": 4,
+        "shots": 40,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 10,
+      "clubName": "Dortmund"
+    },
+    {
+      "id": 17,
+      "number": 9,
+      "name": "Maximilian Beier",
+      "position": "Forward",
+      "nationality": "Germany",
+      "statistics": {
+        "appearances": 22,
+        "goals": 6,
+        "assists": 3,
+        "shots": 38,
+        "yellowCards": 1,
+        "redCards": 0
+      },
+      "clubId": 10,
+      "clubName": "Dortmund"
+    }
+  ]
+}
